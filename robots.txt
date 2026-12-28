@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spirerouterecollect.github.io/save-garage-gta-6-save-editor-save-editor-sup/sitemap.xml
